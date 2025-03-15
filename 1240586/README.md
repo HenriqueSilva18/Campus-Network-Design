@@ -39,7 +39,7 @@
 
 ### 3.2.1. Floor Layout ###
 
-![Floor_Ground](./Ground Floor/ground-floor-empty.png)
+![Floor_Ground](./ground floor/ground-floor-empty.png)
 
 ### 3.2.2. Rooms ###
 
@@ -61,7 +61,7 @@
 
 ### 3.3.1. Floor Layout ###
 
-![Floor_1](./Floor 1/floor1-empty.png)
+![Floor_1](./floor1/floor1-empty.png)
 
 ### 3.3.2. Rooms ###
 
