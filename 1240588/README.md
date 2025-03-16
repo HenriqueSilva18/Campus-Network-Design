@@ -120,10 +120,10 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
     It was needed 1 CP in the first floor due to high density of outlets, it is located above ceiling.
 
 #### 4.1.3.1 Ground Floor ####
-![floor_ground-connectors&optical.png](images/ground/floor_ground-connectors&optical.png)
+![floor_ground-connectors%26optical.png](images/ground/floor_ground-connectors%26optical.png)
 
 #### 4.1.3.2 First Floor ####
-![floor_first-connectors&optical.png](images/first/floor_first-connectors&optical.png)
+![floor_first-connectors%26optical.png](images/first/floor_first-connectors%26optical.png)
 
 ### 4.2. Patch Panels ###
 
@@ -137,10 +137,10 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
     Each connection to a outlet ou a acess point is a distinct cable. 
     Each one of these cables come directly from the floor's respective HCC.
 #### 5.1.1. Ground Floor ####
-![floor_ground-all.png](images/ground/floor_ground-all.png)
+![floor_ground-cables&outlets&aps.png](images/ground/floor_ground-all.png)
 
 #### 5.1.2. First Floor ####
-![floor_first-all.png](images/first/floor_first-all.png)
+![floor_first-cables&outlets&aps.png](images/first/floor_first-all.png)
 
 ### 5.2. Types ###
     Optical fiber is only used to conduct the signal from outside to the ICC and from the ICC to each HCC.
