@@ -117,7 +117,7 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
     In the ground floor it is located in the room 3.0.14 and in the first floor, it is right above in room 3.1.8.
 
 #### 4.1.3. Consolidation Point (CP) ####
-    It was need 1 CP in the first floor due to high density of outlets, it is located above ceiling.
+    It was needed 1 CP in the first floor due to high density of outlets, it is located above ceiling.
 
 #### 4.1.3.1 Ground Floor ####
 ![floor_ground-connectors&optical.png](images/ground/floor_ground-connectors&optical.png)
@@ -128,9 +128,9 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
 ### 4.2. Patch Panels ###
 
 | Floor  | Outlets + APs | 24 ports Patch Panels | Switches |      Racks      |
-|:------:|:-------:|:---------------------:|:--------:|:---------------:|
-| Ground |   75    |           4           |    4     | (4+4) * 2 = 16U |
-| First  |   74    |           4           |    4     | (4+4) * 2 = 16U |
+|:------:|:-------------:|:---------------------:|:--------:|:---------------:|
+| Ground |      75       |           4           |    4     | (4+4) * 2 = 16U |
+| First  |      74       |           4           |    4     | (4+4) * 2 = 16U |
 
 ## 5. Cables ##
 ### 5.1. Layout ###
@@ -149,8 +149,8 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
 
 ## 6. Inventory ##
 ### 6.1. Overview ###
-| Floor  | Outlets | Access Points |  CP | HCC | ICC | Copper Cable (m) | Optical Fiber Cable (m) |
-|:------:|:-------:|:-------------:|:---:|:---:|:---:|:----------------:|:-----------------------:|
-| Ground |   74    |       1       |  0  |  1  |  1  |      317,43      |          60,24          |
-| First  |   72    |       2       |  1  |  1  |  0  |      191,08      |           0,58          |
-| Total  |   162   |      13       |  0  |  2  |  1  |      508,51      |          60,82          |
+| Floor  | Outlets | Access Points |  CP | HCC | ICC |  Copper Cable (m) | Optical Fiber Cable (m) |
+|:------:|:-------:|:-------------:|:---:|:---:|:---:|:-----------------:|:-----------------------:|
+| Ground |   74    |       1       |  0  |  1  |  1  |      2532,93      |          60,82          |
+| First  |   72    |       2       |  1  |  1  |  0  |       949,62      |           0,56          |
+| Total  |   162   |      13       |  0  |  2  |  1  |      3482,55      |          60,82          |
