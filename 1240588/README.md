@@ -137,10 +137,10 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
     Each connection to a outlet ou a acess point is a distinct cable. 
     Each one of these cables come directly from the floor's respective HCC.
 #### 5.1.1. Ground Floor ####
-![floor_ground-cables&outlets&aps.png](images/ground/floor_ground-all.png)
+![floor_ground-all.png](images/ground/floor_ground-all.png)
 
 #### 5.1.2. First Floor ####
-![floor_first-cables&outlets&aps.png](images/first/floor_first-all.png)
+![floor_first-all.png](images/first/floor_first-all.png)
 
 ### 5.2. Types ###
     Optical fiber is only used to conduct the signal from outside to the ICC and from the ICC to each HCC.
