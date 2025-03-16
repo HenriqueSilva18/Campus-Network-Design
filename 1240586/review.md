@@ -190,8 +190,8 @@ As the access point range is 30 meters, I decided to use only one on each floor 
     
 | Floor  | Outlets | 24 ports Patch Panels | 48 ports Patch Panels | Switches |        Total         |
 |:------:|:-------:|:---------------------:|:---------------------:|:--------:|:--------------------:|
-| Ground |   44    |          2            |           0           |     1    |          4U          |
-| First  |   34    |          0            |           1           |     1    |          4U          |
+| Ground |   44    |          2            |           0           |     1    |          2U          |
+| First  |   34    |          0            |           1           |     1    |          2U          |
 
 
     Patch Panels:
