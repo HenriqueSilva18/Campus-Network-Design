@@ -188,20 +188,30 @@ As the access point range is 30 meters, I decided to use only one on each floor 
 
 ## 8. Patch Panels ##
     
-| Floor  | Outlets | 24 ports Patch Panels | 48 ports Patch Panels | Switches |        Total         |
-|:------:|:-------:|:---------------------:|:---------------------:|:--------:|:--------------------:|
-| Ground |   44    |          2            |           0           |     1    |          2U          |
-| First  |   34    |          0            |           1           |     1    |          2U          |
+| Floor  | Outlets | 24 ports Patch Panels | 48 ports Patch Panels | Switches 48p |        Total         |
+|:------:|:-------:|:---------------------:|:---------------------:|:------------:|:--------------------:|
+| Ground |   44    |          2            |           0           |     1        |          8U          |
+| First  |   34    |          0            |           1           |     1        |          8U          |
+
+(Number of U for Patch Panels+Number of U for Switches) × 2
+
+Ground Floor:
+
+Patch Panels: 2U (two 24-port patch panels, each occupying 1U)
+Switches: 2U (one 48-port switch, occupying 2U)
+Total Required Space:
+(2U+2U)×2=8U
+
+First Floor:
+Patch Panels: 2U (one 48-port patch panel, occupying 2U)
+Switches: 2U (one 48-port switch, occupying 2U)
+Total Required Space:
+
+(2U+2U)×2=8U
+
+Since commercially available rack sizes start at 6U, and the calculated requirement is 8U, we must select the next available size, typically 12U, to allow for future expansion. This ensures that the structured cabling infrastructure remains scalable and adaptable for additional network equipment in the future.
 
 
-    Patch Panels:
-
-    Ground Floor: 2 x 24-port patch panels, each occupying 1U → 2U
-    First Floor: 1 x 48-port patch panel, occupying 2U → 2U
-
-    1 switch = 2U
-
-    2U + 2U = 4U
 
 ## 9. Inventory ##
 
