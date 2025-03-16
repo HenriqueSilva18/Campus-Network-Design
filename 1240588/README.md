@@ -76,7 +76,6 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
 ## 3. Outlets and  Acess Points ###
     We assumed that this building will be used by a large number of people, so we designed the network to support a large an equaly large number of devices simultaneously.
     The number of devices that the network support simultaneously can be increased by upgrading the model of the acess points or adding more acess points.
-    In this project, we chose a model that supports up to 30 devices.
     Please note that adding more access points may change the layout and configuration of the rest.
 ### 3.1. Outlets ###
 #### 3.1.1. Overview ####
