@@ -8,8 +8,8 @@
 | Task  |                                       Task description                                        |          Assignee          |
 |:-----:|:---------------------------------------------------------------------------------------------:|:--------------------------:|
 | T.1.1 | Development of a structured cabling project for building 1, encompassing the campus backbone. |  Duarte Machado - 1240586  |
-| T.1.2 |                  Development of a structured cabling project for building 2.                  |  Henrique Silva - 1240588  |
-| T.1.3 |                  Development of a structured cabling project for building 3.                  |     Luís Cruz - 1241705    |
+| T.1.2 |                  Development of a structured cabling project for building 2.                  |     Luís Cruz - 1241705    |
+| T.1.3 |                  Development of a structured cabling project for building 3.                  |  Henrique Silva - 1240588  |
 
 ### 3. Subtasks ###
 #### 3.1 Global Subtasks ####
