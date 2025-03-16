@@ -107,7 +107,7 @@ There are no required network outlets in rooms 2.1.12.
 
 | Floor  | Outlets + APs | 24 ports Patch Panels | Switches |      Racks      |
 |:------:|:-------:|:---------------------:|:--------:|:---------------:|
-| Ground |   56    |           4           |    4     | (4+4) * 2 = 16U |
+| Ground |   56    |           3           |    3     | (3+3) * 2 = 12U |
 | First  |   84    |           4           |    4     | (4+4) * 2 = 16U |
 
 ## 5. Cables ##
