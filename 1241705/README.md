@@ -1,4 +1,4 @@
-# Building 1 #
+# Building 2 #
 ## 1. Introduction
     This file documents the planning of the Building 2.
 
