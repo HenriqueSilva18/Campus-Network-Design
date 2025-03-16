@@ -152,7 +152,7 @@ As the access point range is 30 meters, I decided to use only one on each floor 
 
 ### 6.3. Length ###
 #### 6.3.1. Ground Floor ####
-    Overall in the ground floor we used 355,8 meters of Cooper Cable that is underfloor
+    Overall in the ground floor we used 355,8 meters of Cooper Cable
 
     
     | Room  | Copper Cable | Optical Fiber Cable |
@@ -168,7 +168,7 @@ As the access point range is 30 meters, I decided to use only one on each floor 
 
 #### 6.3.2. Floor 1 ####
 
-    Overall in the floor 1 we used 367,94 meters of Cooper Cable that is underfloor
+    Overall in the floor 1 we used 367,94 meters of Cooper Cable 
 
     | Room  | Copper Cable | Optical Fiber Cable |
     |:-----:|:------------:|:-------------------:|
