@@ -121,12 +121,12 @@ As the access point range is 30 meters, I decided to use only one on each floor 
 
 #### 5.1.1. Intermediate Cross-Connect (ICC) #### 
     Only one ICC is needed for this building.
-    The intermediate cross-connect for this building is located in the room 1.1.4.
+    The intermediate cross-connect for this building is located in the room 1.1.3.
     For this to be possible, the optical fiber coming from the outside the building is being conducted to this room via underground cable passageways.
 
 #### 5.1.2. Horizontal Cross-Connects (HCCs) ####
     Only 2 HCCs are needed in this building, 1 per floor.
-    In the ground floor it's located in the room 1.0.5 and in the first floor, it's right above, in room 1.1.4.
+    In the ground floor it's located in the room 1.0.5 and in the first floor, it's right above, in room 1.1.3.
 
 #### 5.1.3. Main Cross-Connect (MCC) ####
     The MCC was installed on floor 1, in the datacentre.
@@ -167,6 +167,8 @@ As the access point range is 30 meters, I decided to use only one on each floor 
     | TOTAL |     355,8    |          2          |
 
 #### 6.3.2. Floor 1 ####
+
+    Overall in the floor 1 we used 367,94 meters of Cooper Cable that is underfloor
 
     | Room  | Copper Cable | Optical Fiber Cable |
     |:-----:|:------------:|:-------------------:|
