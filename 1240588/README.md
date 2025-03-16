@@ -93,7 +93,7 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
 | First  |       2       |
 
 #### 3.2.2. Configuration ####
-    All the acess points are placed in the cealing.
+    All the acess points are placed in the ceiling.
     The range of every access point is configured to be around 25-30 meters.
 #### 3.2.3 Location ####
 ##### 3.2.1. Ground Floor #####
