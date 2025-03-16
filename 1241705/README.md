@@ -118,7 +118,7 @@ There are no required network outlets in rooms 2.1.12.
 ![floor0all.jpg](floors_final/floor0all.jpg)
 
 #### 5.1.2. First Floor ####
-![floor1all.jpg](floors_final/floor1all.jpg)
+![floor1all.png](floors_final/floor1all.png)
 
 ### 5.2. Types ###
     Optical fiber is only used to conduct the signal from outside to the ICC and from the ICC to each HCC.
