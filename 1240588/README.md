@@ -151,6 +151,6 @@ There are no required network outlets in rooms 3.1.1 and 3.1.8.
 ### 6.1. Overview ###
 | Floor  | Outlets | Access Points |  CP | HCC | ICC |  Copper Cable (m) | Optical Fiber Cable (m) |
 |:------:|:-------:|:-------------:|:---:|:---:|:---:|:-----------------:|:-----------------------:|
-| Ground |   74    |       1       |  0  |  1  |  1  |      2532,93      |          60,82          |
-| First  |   72    |       2       |  1  |  1  |  0  |       949,62      |           0,56          |
-| Total  |   162   |      13       |  0  |  2  |  1  |      3482,55      |          60,82          |
+| Ground |    74   |       1       |  0  |  1  |  1  |      2532,93      |          60,82          |
+| First  |    72   |       2       |  1  |  1  |  0  |       949,62      |           0,56          |
+| Total  |   146   |       3       |  1  |  2  |  1  |      3482,55      |          61,38          |
