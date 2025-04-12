@@ -1,7 +1,7 @@
 # Project 1 - Sprint 2 planning #
 
 ### 1. Scrum Master: ###
-**Duarte Machado (1240586).**
+**Henrique Silva(1240588).**
 
 ### 2. Backlog: ###
 
@@ -14,7 +14,7 @@
 ### 3. Technical decisions ###
 #### 3.1. Packet Tracer Version ####
 
-tbd
+8.2.2.0400
 
 #### 3.2. IP's and VLAN's ####
 
@@ -35,70 +35,79 @@ tbd
 
 | Building |    Subnet    |     Mask      |
 |:--------:|:------------:|:-------------:|
-|    1     |              |               |
-|    2     |              |               |
-|    3     |              |               |
+|    1     |  10.24.80.0  | 255.255.252.0 |
+|    2     |  10.24.84.0  | 255.255.252.0 |
+|    3     |  10.24.88.0  | 255.255.252.0 |
 
 
-| Building | Vlan Id |   Name    | Nodes |         Ip          |      Mask       |
-|:--------:|:-------:|:---------:|:-----:|:-------------------:|:---------------:|
-|    1     |   393   | Backbone  |  220  |                     |                 |
-|    1     |   394   |  B1-DMZ   |  110  |                     |                 |
-|    1     |   395   |  B1-WIFI  |  95   |                     |                 | 
-|    1     |   396   |  B1-VOIP  |  70   |                     |                 |
-|    1     |   397   | B1-OUT-F0 |  40   |                     |                 |
-|    1     |   398   | B1-OUT-F1 |  45   |                     |                 |
-|    2     |   399   |  B2-WIFI  |  200  |                     |                 |
-|    2     |   400   | B2-OUT-F1 |  110  |                     |                 | 
-|    2     |   401   |  B2-VOIP  |  120  |                     |                 |
-|    2     |   402   | B2-OUT-F0 |  100  |                     |                 |
-|    2     |   403   |  B2-DMZ   |  60   |                     |                 |
-|    3     |   404   |  B3-WIFI  |  220  |                     |                 |
-|    3     |   405   |  B3-VOIP  |  170  |                     |                 |
-|    3     |   406   | B3-OUT-F1 |  135  |                     |                 |
-|    3     |   407   | B3-OUT-F0 |  115  |                     |                 |
-|    3     |   408   |  B3-DMZ   |  50   |                     |                 |
+| Building | Vlan Id |   Name    | Nodes |       Ip        |       Mask        |
+|:--------:|:-------:|:---------:|:-----:|:---------------:|:-----------------:|
+|    1     |   393   | Backbone  |  220  |   10.24.80.0    |   255.255.255.0   |
+|    1     |   394   |  B1-DMZ   |  110  |   10.24.81.0    |  255.255.255.128  |
+|    1     |   395   |  B1-WIFI  |   95  |   10.24.81.128  |  255.255.255.128  | 
+|    1     |   396   |  B1-VOIP  |   70  |   10.24.82.0    |  255.255.255.128  |
+|    1     |   397   | B1-OUT-F0 |   40  |   10.24.82.128  |  255.255.255.192  |
+|    1     |   398   | B1-OUT-F1 |   45  |   10.24.82.192  |  255.255.255.192  |
+|    2     |   399   |  B2-WIFI  |  200  |   10.24.84.0    |   255.255.255.0   |
+|    2     |   400   | B2-OUT-F1 |  110  |   10.24.85.0    |  255.255.255.128  | 
+|    2     |   401   |  B2-VOIP  |  120  |   10.24.85.128  |  255.255.255.128  |
+|    2     |   402   | B2-OUT-F0 |  100  |   10.24.86.0    |  255.255.255.128  |
+|    2     |   403   |  B2-DMZ   |   60  |   10.24.86.128  |  255.255.255.192  |
+|    3     |   404   |  B3-WIFI  |  220  |   10.24.88.0    |   255.255.255.0   |
+|    3     |   405   |  B3-VOIP  |  170  |   10.24.89.0    |   255.255.255.0   |
+|    3     |   406   | B3-OUT-F1 |  135  |   10.24.90.0    |   255.255.255.0   |
+|    3     |   407   | B3-OUT-F0 |  115  |   10.24.91.0    |  255.255.255.128  |
+|    3     |   408   |  B3-DMZ   |   50  |   10.24.91.128  |  255.255.255.192  |
+
+
+#### 3.2.1 IPs for each router in Backbone VLAN ####
+
+|   Routers  |      Ip      |     Mask      |
+|:----------:|:------------:|:-------------:|
+|  Backbone  |  10.24.80.1  | 255.255.255.0 |
+| Building 1 |  10.24.80.2  | 255.255.255.0 |
+| Building 2 |  10.24.80.3  | 255.255.255.0 |
+| Building 3 |  10.24.80.4  | 255.255.255.0 |
 
 #### 3.3. Naming Convention ####
 - **VTP domain name:** r2425dhg5
 
 
 - **Access Point:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** AccessPoint-PT
+  - **Name:** AP*number*-B*nBuilding*-F*nFloor* (ex. AP1-B1-F1)
 
   
 - **Laptop:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** Laptop-PT
+  - **Name:** Laptop*number*-B*nBuilding*-F*nFloor* (ex. Laptop1-B1-F1)
   
 
 - **PC:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** PC-PT
+  - **Name:** PC-B*nBuilding*-F*nFloor* (ex. PC-B1-F1)
   
 
 - **Router:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** 2811
+  - **Name:** Router-B*nBuilding* (ex. Router-B1)
 
 
 - **Server:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** Server-PT
+  - **Name:** Server*number*-B*nBuilding*-F*nFloor* (ex. Server1-B1-F1)
 
 
 - **Switch:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** Switch-PT-Empty
+  - **Name:** Switch-B*nBuilding*-F*nFloor*-*HCC* (ex. Switch-B1-F1-HCC) and
+Switch-B*nBuilding*-*ICC/MCC* (ex. Switch-B1-F1-HCC)
 
 
 - **VoIP Phone:**
-  - **Model:** 
-  - **Name:** 
+  - **Model:** 7960
+  - **Name:** VoIP*number*-B*nBuilding*-F*nFloor* (ex. Phone1-B1-F1)
   
-
-
 
 ### 4. IPv4 networks ###
 #### 4.1. Backbone ####
