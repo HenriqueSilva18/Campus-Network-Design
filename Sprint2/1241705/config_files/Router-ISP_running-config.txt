@@ -13,7 +13,7 @@ hostname Router
 !
 !
 !
-ip cef
+no ip cef
 no ipv6 cef
 !
 !
@@ -39,7 +39,7 @@ spanning-tree mode pvst
 !
 !
 interface FastEthernet0/0
- ip address 87.5.127.218 255.255.255.252
+ ip address 87.5.127.217 255.255.255.252
  duplex auto
  speed auto
 !
@@ -54,6 +54,7 @@ interface Vlan1
  shutdown
 !
 ip classless
+ip route 10.24.80.0 255.255.252.0 87.5.127.218 
 !
 ip flow-export version 9
 !

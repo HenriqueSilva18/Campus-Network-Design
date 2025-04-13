@@ -4,7 +4,7 @@ no service timestamps log datetime msec
 no service timestamps debug datetime msec
 no service password-encryption
 !
-hostname Router-B2
+hostname Router
 !
 !
 !
@@ -19,7 +19,7 @@ no ipv6 cef
 !
 !
 !
-license udi pid CISCO2811/K9 sn FTX101774MR-
+license udi pid CISCO2811/K9 sn FTX10173V55-
 !
 !
 !
@@ -57,18 +57,37 @@ interface FastEthernet1/0.393
  encapsulation dot1Q 393
  ip address 10.24.80.3 255.255.255.0
 !
+interface FastEthernet1/0.399
+ encapsulation dot1Q 399
+ ip address 10.24.84.1 255.255.255.0
+!
 interface FastEthernet1/0.400
  encapsulation dot1Q 400
- ip address 10.24.84.1 255.255.255.0
+ ip address 10.24.85.1 255.255.255.128
+!
+interface FastEthernet1/0.401
+ encapsulation dot1Q 401
+ ip address 10.24.85.129 255.255.255.128
+!
+interface FastEthernet1/0.402
+ encapsulation dot1Q 402
+ ip address 10.24.86.1 255.255.255.128
+!
+interface FastEthernet1/0.403
+ encapsulation dot1Q 403
+ ip address 10.24.86.129 255.255.255.192
 !
 interface Vlan1
  no ip address
  shutdown
 !
+router rip
+!
 ip classless
 ip route 10.24.80.0 255.255.252.0 10.24.80.2 
 ip route 10.24.88.0 255.255.252.0 10.24.80.4 
 ip route 10.24.80.0 255.255.252.0 10.24.80.1 
+ip route 87.5.127.216 255.255.255.252 10.24.80.1 
 ip route 0.0.0.0 0.0.0.0 10.24.80.1 
 !
 ip flow-export version 9
