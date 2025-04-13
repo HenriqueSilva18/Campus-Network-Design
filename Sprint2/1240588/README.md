@@ -26,4 +26,4 @@
 
 ### 3. Building 3 simulation ###
 
-![building3.png](./Building3.png)
+![building3.png](./building3.png)
