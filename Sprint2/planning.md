@@ -145,8 +145,6 @@ Switch-B*nBuilding*-*ICC/MCC* (ex. Switch-B1-F1-HCC)
 
 ### 5. Technical decisions ###
 
-Regarding the building connections in the backbone, changes were made from Sprint 1. In Sprint 1, the connections between buildings were a simple point-to-point configuration: Building 1 to Building 2, and Building 1 to Building 3. This created a single point of failure at Building 1.
+Regarding the building connections in the backbone, changes were made from Sprint 1. In Sprint 1, the connections between buildings were a simple point-to-point configuration: Building 1 to Building 2, and Building 1 to Building 3. This created a single point of failure at Building 1. In Sprint 2, the team implemented a redundant loop topology, connecting Building 1 to Building 2, Building 2 to Building 3, and Building 3 back to Building 1, having Spanning Tree Protocol activated to prevent broadcast storms. This change significantly improves the reliability and availability of the backbone network.
 
-In Sprint 2, the team implemented a redundant loop topology, connecting Building 1 to Building 2, Building 2 to Building 3, and Building 3 back to Building 1, having Spanning Tree Protocol activated to prevent broadcast storms. 
-
-This change significantly improves the reliability and availability of the backbone network.
+Changes were made from Sprint 1 regarding Consolidation Points. In Building 1 there were 4 consolidation points (2 per floor) in Sprint 1 and there are none in this Sprint. In Building 2, there were no consolidation points and now there are two, one per each floor.
