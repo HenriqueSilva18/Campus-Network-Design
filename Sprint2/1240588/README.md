@@ -1,7 +1,7 @@
 # Project 1 - Sprint 2 - Building 3 #
 
 ### 1. IPv4 addresses ###
-#### 1.1 Building 1 ####
+#### 1.1 Building 3 ####
 
     End user outlets on the ground floor: 115 nodes
     End user outlets on floor one: 135 nodes
@@ -14,10 +14,12 @@
 
 | Vlan Id  |   Name    | Nodes |         Ip          |      Mask       |
 |:--------:|:---------:|:-----:|:-------------------:|:---------------:|
-|   404    |  B3-WIFI  |  220  |                     |                 |
-|   405    |  B3-VOIP  |  170  |                     |                 | 
-|   406    | B3-OUT-F1 |  135  |                     |                 |
-|   407    | B3-OUT-F0 |  115  |                     |                 |
-|   408    |   B3-DMZ  |   50  |                     |                 |
+|   404    |  B3-WIFI  |  220  |   10.24.88.0 / 24   |  255.255.255.0  |
+|   405    |  B3-VOIP  |  170  |   10.24.89.0 / 24   |  255.255.255.0  | 
+|   406    | B3-OUT-F1 |  135  |   10.24.90.0 / 24   |  255.255.255.0  |
+|   407    | B3-OUT-F0 |  115  |   10.24.91.0 / 25   |  255.255.255.128|
+|   408    |   B3-DMZ  |   50  |   10.24.91.128 / 26 |  255.255.255.192|
 
-### 3. Building 3 simulation ###
+### 3. Building 3 simulation ##4
+
+![building3.png](./Building3.png)

@@ -4,7 +4,7 @@ no service timestamps log datetime msec
 no service timestamps debug datetime msec
 no service password-encryption
 !
-hostname Router
+hostname Router-B1
 !
 !
 !
@@ -56,6 +56,10 @@ interface FastEthernet1/0
 interface FastEthernet1/0.393
  encapsulation dot1Q 393
  ip address 10.24.80.2 255.255.255.0
+!
+interface FastEthernet1/0.397
+ encapsulation dot1Q 397
+ ip address 10.24.82.129 255.255.255.192
 !
 interface Vlan1
  no ip address
