@@ -63,6 +63,9 @@ router rip
 !
 ip classless
 ip route 0.0.0.0 0.0.0.0 87.5.127.217 
+ip route 10.24.80.0 255.255.252.0 10.24.80.2 
+ip route 10.24.84.0 255.255.252.0 10.24.80.3 
+ip route 10.24.88.0 255.255.252.0 10.24.80.4 
 !
 ip flow-export version 9
 !
