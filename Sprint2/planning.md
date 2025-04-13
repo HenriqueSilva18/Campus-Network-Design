@@ -4,6 +4,10 @@
 **Henrique Silva(1240588).**
 
 ### 2. Backlog: ###
+#### 2.1 Class and team ####
+
+Class 2DH and team 5.
+As the team only has 3 members, there are not implementations for Building 4 in this project.
 
 | Task  |                                                                                             Task description                                                                                             |          Assignee          |
 |:-----:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------:|
@@ -69,7 +73,7 @@
 | Building 2 |  10.24.80.3  | 255.255.255.0 |
 | Building 3 |  10.24.80.4  | 255.255.255.0 |
 
-#### 3.3. Naming Convention ####
+#### 3.3. Device Models and Naming Convention ####
 - **VTP domain name:** r2425dhg5
 
 
@@ -138,3 +142,11 @@ Switch-B*nBuilding*-*ICC/MCC* (ex. Switch-B1-F1-HCC)
     Wi-Fi network: 220 nodes
     DMZ (Servers, administration workstations, and network infrastructure devices): 50 nodes
     VoIP (IP-phones): 170 nodes
+
+### 5. Technical decisions ###
+
+Regarding the building connections in the backbone, changes were made from Sprint 1. In Sprint 1, the connections between buildings were a simple point-to-point configuration: Building 1 to Building 2, and Building 1 to Building 3. This created a single point of failure at Building 1.
+
+In Sprint 2, the team implemented a redundant loop topology, connecting Building 1 to Building 2, Building 2 to Building 3, and Building 3 back to Building 1, having Spanning Tree Protocol activated to prevent broadcast storms. 
+
+This change significantly improves the reliability and availability of the backbone network.
