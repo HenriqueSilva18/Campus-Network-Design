@@ -24,6 +24,6 @@
 |   407    | B3-OUT-F0 |  115  |   10.24.91.0   | 255.255.255.128 |
 |   408    |   B3-DMZ  |   50  |  10.24.91.128  | 255.255.255.192 |
 
-### 3. Building 3 simulation ##4
+### 3. Building 3 simulation ###
 
 ![building3.png](./Building3.png)
