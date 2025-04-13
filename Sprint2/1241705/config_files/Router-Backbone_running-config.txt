@@ -4,7 +4,7 @@ no service timestamps log datetime msec
 no service timestamps debug datetime msec
 no service password-encryption
 !
-hostname Router
+hostname Router-Backbone
 !
 !
 !
@@ -19,7 +19,7 @@ no ipv6 cef
 !
 !
 !
-license udi pid CISCO2811/K9 sn FTX1017R8RD-
+license udi pid CISCO2811/K9 sn FTX1017B5B1-
 !
 !
 !
@@ -39,7 +39,7 @@ spanning-tree mode pvst
 !
 !
 interface FastEthernet0/0
- ip address 87.5.127.218 255.255.255.252
+ ip address 87.5.127.217 255.255.255.252
  duplex auto
  speed auto
 !
@@ -47,6 +47,7 @@ interface FastEthernet0/1
  no ip address
  duplex auto
  speed auto
+ shutdown
 !
 interface FastEthernet1/0
  no ip address
@@ -62,6 +63,10 @@ interface Vlan1
 router rip
 !
 ip classless
+ip route 10.24.84.0 255.255.252.0 10.24.80.3 
+ip route 10.24.88.0 255.255.252.0 10.24.80.4 
+ip route 10.24.80.0 255.255.252.0 10.24.80.2 
+ip route 0.0.0.0 0.0.0.0 87.5.127.218 
 !
 ip flow-export version 9
 !
