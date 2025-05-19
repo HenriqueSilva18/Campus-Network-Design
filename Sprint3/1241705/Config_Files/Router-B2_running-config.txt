@@ -1,0 +1,186 @@
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname Router
+!
+!
+!
+!
+ip dhcp excluded-address 10.24.84.1
+ip dhcp excluded-address 10.24.85.1
+ip dhcp excluded-address 10.24.85.129
+ip dhcp excluded-address 10.24.86.1
+ip dhcp excluded-address 10.24.86.129
+!
+ip dhcp pool B2-WIFI
+ network 10.24.84.0 255.255.255.0
+ default-router 10.24.84.1
+ dns-server 10.24.86.130
+ domain-name building-2.rcomp-24-25-dh-g5
+ip dhcp pool B2-OUT-F1
+ network 10.24.85.0 255.255.255.128
+ default-router 10.24.85.1
+ dns-server 10.24.86.130
+ domain-name building-2.rcomp-24-25-dh-g5
+ip dhcp pool B2-VOIP
+ network 10.24.85.128 255.255.255.128
+ default-router 10.24.85.129
+ option 150 ip 10.24.85.129
+ dns-server 10.24.86.130
+ domain-name building-2.rcomp-24-25-dh-g5
+ip dhcp pool B2-OUT-F0
+ network 10.24.86.0 255.255.255.128
+ default-router 10.24.86.1
+ dns-server 10.24.86.130
+ domain-name building-2.rcomp-24-25-dh-g5
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX10172ZTU-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ no ip address
+ duplex auto
+ speed auto
+ shutdown
+!
+interface FastEthernet0/1
+ no ip address
+ duplex auto
+ speed auto
+ shutdown
+!
+interface FastEthernet1/0
+ no ip address
+ ip access-group 100 in
+ ip nat outside
+!
+interface FastEthernet1/0.393
+ encapsulation dot1Q 393
+ ip address 10.24.80.3 255.255.255.0
+ ip nat outside
+!
+interface FastEthernet1/0.399
+ encapsulation dot1Q 399
+ ip address 10.24.84.1 255.255.255.0
+ ip nat inside
+!
+interface FastEthernet1/0.400
+ encapsulation dot1Q 400
+ ip address 10.24.85.1 255.255.255.128
+ ip nat inside
+!
+interface FastEthernet1/0.401
+ encapsulation dot1Q 401
+ ip address 10.24.85.129 255.255.255.128
+ ip nat inside
+!
+interface FastEthernet1/0.402
+ encapsulation dot1Q 402
+ ip address 10.24.86.1 255.255.255.128
+ ip nat inside
+!
+interface FastEthernet1/0.403
+ encapsulation dot1Q 403
+ ip address 10.24.86.129 255.255.255.192
+ ip nat inside
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router ospf 1
+ router-id 2.2.2.2
+ log-adjacency-changes
+ network 10.24.84.0 0.0.0.255 area 2
+ network 10.24.85.0 0.0.0.127 area 2
+ network 10.24.85.128 0.0.0.127 area 2
+ network 10.24.86.0 0.0.0.127 area 2
+ network 10.24.86.128 0.0.0.63 area 2
+ network 10.24.80.3 0.0.0.0 area 0
+!
+router rip
+!
+ip nat inside source static tcp 10.24.86.130 80 10.24.80.3 80 
+ip nat inside source static tcp 10.24.86.130 443 10.24.80.3 443 
+ip classless
+!
+ip flow-export version 9
+!
+!
+access-list 100 deny ip 10.24.84.0 0.0.3.255 10.24.84.0 0.0.3.255
+access-list 100 permit icmp any any echo
+access-list 100 permit icmp any any echo-reply
+access-list 100 permit tcp any host 10.24.86.129 eq www
+access-list 100 permit tcp any host 10.24.86.129 eq 443
+access-list 100 permit udp any host 10.24.86.129 eq tftp
+access-list 100 permit ospf any any
+access-list 100 permit tcp any host 10.24.80.3 eq www
+access-list 100 permit tcp any host 10.24.80.3 eq 443
+access-list 100 permit ip any any
+!
+!
+!
+!
+!
+telephony-service
+ max-ephones 5
+ max-dn 5
+ ip source-address 10.24.85.129 port 2000
+ auto assign 1 to 5
+!
+ephone-dn 2
+ number 2002
+!
+ephone-dn 1
+ number 2001
+!
+ephone 1
+ device-security-mode none
+ mac-address 00E0.8FBB.298A
+ type 7960
+ button 1:1
+!
+ephone 2
+ device-security-mode none
+ mac-address 0000.0C37.2451
+ type 7960
+ button 1:2
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ login
+!
+!
+!
+end
+
