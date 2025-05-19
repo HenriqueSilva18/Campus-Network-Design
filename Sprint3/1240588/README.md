@@ -127,35 +127,35 @@ Building 3 Router
 ___
 ## Sub-interfaces for VLANs (inwards facing)
 ```
-! 1. Bloquear spoofing interno (exceto DMZ)
+! 1. Block internal spoofing (except for DMZ)
 access-list 100 deny ip 10.24.88.0 0.0.3.255 10.24.88.0 0.0.3.255
 
-! 2. Permitir ICMP (ping)
+! 2. Allow ICMP (ping)
 access-list 100 permit icmp any any echo
 access-list 100 permit icmp any any echo-reply
 
-! 3. Permitir DNS, HTTP e HTTPS para a DMZ (servidor DNS: 10.24.91.130)
+! 3. Allow DNS, HTTP and HTTPS for DMZ (DNS server: 10.24.91.130)
 access-list 100 permit tcp any host 10.24.91.130 eq 80
 access-list 100 permit tcp any host 10.24.91.130 eq 443
 access-list 100 permit udp any host 10.24.91.130 eq 53
 access-list 100 permit tcp any host 10.24.91.130 eq 53
 
-! 4. Permitir serviços para o router: DHCP, TFTP, OSPF, NAT
+! 4. Allow services to the router: DHCP, TFTP, OSPF, NAT
 
-! DHCP (descoberta DHCP → 0.0.0.0 → 255.255.255.255)
+! DHCP (discovered DHCP → 0.0.0.0 → 255.255.255.255)
 access-list 100 permit udp any eq 68 any eq 67
 
-! TFTP (para IP phones, assumindo que o TFTP está na router ou na VOIP VLAN)
+! TFTP traffic for VoIP phones
 access-list 100 permit udp any host 10.24.89.1 eq 69
 
 ! OSPF
 access-list 100 permit ospf any any
 
-! NAT redirecionado para HTTP/HTTPS do segundo servidor (10.24.91.131)
+! NAT redirected to HTTP/HTTPS of the 2nd server (10.24.91.131)
 access-list 100 permit tcp any host 10.24.91.131 eq 80
 access-list 100 permit tcp any host 10.24.91.131 eq 443
 
-! 5. Permitir todo o resto
+! 5. Allow everything else
 access-list 100 permit ip any any
 
 ```
