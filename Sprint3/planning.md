@@ -108,7 +108,6 @@ Each building uses a different prefix to allow call forwarding between buildings
 - **Subdomains for Other Buildings:**
   - `building-2.rcomp-24-25-dh-g5`
   - `building-3.rcomp-24-25-dh-g5`
-  - `building-4.rcomp-24-25-dh-g5`
 
 ---
 
@@ -117,10 +116,9 @@ Each building uses a different prefix to allow call forwarding between buildings
 All DNS servers must be named `ns` within their domain.  
 Building 1 hosts the root DNS server for the team.
 
-| Building     | DNS Domain                        | DNS Server Name                   | 
-|--------------|-----------------------------------|-----------------------------------|
-| Building 1   | rcomp-24-25-dh-g5                 | ns.rcomp-24-25-dh-g5              | 
-| Building 2   | building-2.rcomp-24-25-dh-g5      | ns.building-2.rcomp-24-25-dh-g5   |
-| Building 3   | building-3.rcomp-24-25-dh-g5      | ns.building-3.rcomp-24-25-dh-g5   |
-| Building 4   | building-4.rcomp-24-25-dh-g5      | ns.building-4.rcomp-24-25-dh-g5   |
+| Building     | DNS Domain                        | DNS Server Name                   | DNS Server IPv4 Address |
+|--------------|-----------------------------------|-----------------------------------|-------------------------|
+| Building 1   | rcomp-24-25-dh-g5                 | ns.rcomp-24-25-dh-g5              | 10.24.81.2|
+| Building 2   | building-2.rcomp-24-25-dh-g5      | ns.building-2.rcomp-24-25-dh-g5   | 10.24.86.130|
+| Building 3   | building-3.rcomp-24-25-dh-g5      | ns.building-3.rcomp-24-25-dh-g5   | 10.24.91.130|
     
