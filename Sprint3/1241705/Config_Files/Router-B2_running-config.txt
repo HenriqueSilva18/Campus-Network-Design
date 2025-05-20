@@ -84,6 +84,7 @@ interface FastEthernet1/0
 interface FastEthernet1/0.393
  encapsulation dot1Q 393
  ip address 10.24.80.3 255.255.255.0
+ ip access-group 100 in
  ip nat outside
 !
 interface FastEthernet1/0.399
@@ -116,19 +117,23 @@ interface Vlan1
  shutdown
 !
 router ospf 1
- router-id 2.2.2.2
+ router-id 10.24.80.3
  log-adjacency-changes
  network 10.24.84.0 0.0.0.255 area 2
  network 10.24.85.0 0.0.0.127 area 2
  network 10.24.85.128 0.0.0.127 area 2
  network 10.24.86.0 0.0.0.127 area 2
  network 10.24.86.128 0.0.0.63 area 2
+ network 10.24.84.0 0.0.3.255 area 2
  network 10.24.80.3 0.0.0.0 area 0
+ network 10.24.80.0 0.0.0.255 area 0
 !
 router rip
 !
 ip nat inside source static tcp 10.24.86.130 80 10.24.80.3 80 
 ip nat inside source static tcp 10.24.86.130 443 10.24.80.3 443 
+ip nat inside source static tcp 10.24.86.130 53 10.24.80.3 53 
+ip nat inside source static udp 10.24.86.130 53 10.24.80.3 53 
 ip classless
 !
 ip flow-export version 9
@@ -137,13 +142,18 @@ ip flow-export version 9
 access-list 100 deny ip 10.24.84.0 0.0.3.255 10.24.84.0 0.0.3.255
 access-list 100 permit icmp any any echo
 access-list 100 permit icmp any any echo-reply
-access-list 100 permit tcp any host 10.24.86.129 eq www
-access-list 100 permit tcp any host 10.24.86.129 eq 443
-access-list 100 permit udp any host 10.24.86.129 eq tftp
+access-list 100 permit tcp any host 10.24.86.130 eq www
+access-list 100 permit tcp any host 10.24.86.130 eq 443
+access-list 100 permit udp any host 10.24.86.130 eq domain
+access-list 100 permit udp any eq bootpc any eq bootps
+access-list 100 permit udp any host 10.24.86.130 eq tftp
 access-list 100 permit ospf any any
 access-list 100 permit tcp any host 10.24.80.3 eq www
 access-list 100 permit tcp any host 10.24.80.3 eq 443
 access-list 100 permit ip any any
+access-list 100 permit tcp any host 10.24.86.130 eq domain
+access-list 100 permit tcp any host 10.24.86.131 eq www
+access-list 100 permit tcp any host 10.24.86.131 eq 443
 !
 !
 !
