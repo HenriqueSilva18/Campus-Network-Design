@@ -14,7 +14,7 @@
 ### 3. Relevant Project Info ###
 
 
-#### 3.2. OSPF dynamic routing ####
+#### 3.1. OSPF dynamic routing ####
 
     Static routing will no longer be used, thus on every router, the existing static routing tables should be
     erased, the only exception is the default route established in the building 1 router.
@@ -26,7 +26,7 @@
     pointing to the ISP router (default-information originate command).
 
 
-#### 3.3. HTTP servers ####
+#### 3.2. HTTP servers ####
 
     In addition to the already existing server, in each building, a new server must be added to the local DMZ 
     network, as the former, it will have a manually set IPv4 address. 
@@ -34,19 +34,19 @@
     On this server, the HTTP/HTTPS service is to be enabled, and a simple HTML page should be created, 
     the page should at least identify the building it belongs to.
     
-#### 3.5. VoIP service ####
+#### 3.3. VoIP service ####
 
     For VoIP local testing, in each building there should be at least two connected IP phones (7960 model).
     Ports of switches connecting to Cisco IP phones 7960, must have the choice VLAN enabled (switchport
     voice vlan VLANID) and the access VLAN disabled (no switchport access vlan).
 
 
-#### 3.7. NAT (Network Address Translation) ####
+#### 3.4. NAT (Network Address Translation) ####
     HTTP and HTTPS requests received in the router’s backbone interface are redirected to the DNS server
     in the local DMZ. Both HTTP and HTTPS use TCP connections, assume the default service ports
     numbers are used, 80 and 443.
 
-#### 3.8. Static Firewall (ACLs) ####
+#### 3.5. Static Firewall (ACLs) ####
 
 In higher-precedence-first order, traffic access policies to be enforced are:
 * First 
@@ -72,7 +72,7 @@ In higher-precedence-first order, traffic access policies to be enforced are:
 
 ### 4. Technical Decisions ###
 
-#### 1. OSPF Configuration
+#### 4.1. OSPF Configuration
 
 - **Backbone (between buildings):** Area ID `0` (predefined)
 - **OSPF Area for Building 1:** Area ID `1`
@@ -81,7 +81,7 @@ In higher-precedence-first order, traffic access policies to be enforced are:
 
 ---
 
-#### 2. VoIP Numbering Plan
+#### 4.2. VoIP Numbering Plan
 
 Each building uses a different prefix to allow call forwarding between buildings.
 
@@ -102,7 +102,7 @@ Each building uses a different prefix to allow call forwarding between buildings
     
 ---
 
-#### 3. DNS Domain Names
+#### 4.3. DNS Domain Names
 
 - **Root DNS Domain:** `rcomp-24-25-dh-g5`
 - **Subdomains for Other Buildings:**
@@ -112,15 +112,15 @@ Each building uses a different prefix to allow call forwarding between buildings
 
 ---
 
-#### 4. DNS Name Servers
+#### 4.4. DNS Name Servers
 
 All DNS servers must be named `ns` within their domain.  
 Building 1 hosts the root DNS server for the team.
 
-| Building     | DNS Domain                        | DNS Server Name                   | DNS Server IPv4 Address        |
-|--------------|-----------------------------------|-----------------------------------|-------------------------------|
-| Building 1   | rcomp-24-25-dh-g5                 | ns.rcomp-24-25-dh-g5              | `xxx.xxx.xxx.xxx` *(to define)* |
-| Building 2   | building-2.rcomp-24-25-dh-g5      | ns.building-2.rcomp-24-25-dh-g5   | `xxx.xxx.xxx.xxx` *(to collect)* |
-| Building 3   | building-3.rcomp-24-25-dh-g5      | ns.building-3.rcomp-24-25-dh-g5   | `xxx.xxx.xxx.xxx` *(to collect)* |
-| Building 4   | building-4.rcomp-24-25-dh-g5      | ns.building-4.rcomp-24-25-dh-g5   | `xxx.xxx.xxx.xxx` *(to collect)* |
+| Building     | DNS Domain                        | DNS Server Name                   | 
+|--------------|-----------------------------------|-----------------------------------|
+| Building 1   | rcomp-24-25-dh-g5                 | ns.rcomp-24-25-dh-g5              | 
+| Building 2   | building-2.rcomp-24-25-dh-g5      | ns.building-2.rcomp-24-25-dh-g5   |
+| Building 3   | building-3.rcomp-24-25-dh-g5      | ns.building-3.rcomp-24-25-dh-g5   |
+| Building 4   | building-4.rcomp-24-25-dh-g5      | ns.building-4.rcomp-24-25-dh-g5   |
     
